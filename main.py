@@ -1,11 +1,11 @@
 from calculator_modules.operations.basic import add, subtract, multiply, divide
 from calculator_modules.operations.advanced import power, square_root
-
+from calculator_modules.operations.trigonometry import sin, cos
 def main():
     print("Добро пожаловать в калькулятор")
     a = float(input("Введите 1 число: "))
     b = float(input("Введите 2 число: "))
-    operation = input("Введите операцию (+, -, *, /, **, sqrt)")
+    operation = input("Введите операцию (+, -, *, /, **, sqrt, sin, cos)")
     if operation == "+":
         result = add(a, b)
     elif operation == "-":
@@ -18,6 +18,10 @@ def main():
         result = power(a, b)
     elif operation == "sqrt":
         result = square_root(a, b)
+    elif operation == "cos":
+         result = cos(a)
+    elif operation == "sin":
+         result = sin(a)
 
     print(f"Результат {result}")
 
